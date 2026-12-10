@@ -1,0 +1,4 @@
+# NevioCore Tools
+> Free browser tools, no upload, no account. Open source: https://github.com/NevioCore/tools
+- [E-Rechnung lesen](https://nevioniebel.tech/tools/e-rechnung-viewer/): reads XRechnung (UBL/CII) and ZUGFeRD/Factur-X PDF invoices, arithmetic + IBAN checks, print, CSV. German/English.
+- [SkillCheck](https://nevioniebel.tech/tools/skillcheck/): lints SKILL.md, CLAUDE.md, AGENTS.md.

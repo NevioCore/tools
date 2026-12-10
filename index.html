@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NevioCore Tools – kostenlose Werkzeuge, die lokal im Browser laufen</title>
+  <meta name="description" content="Kostenlose kleine Werkzeuge ohne Konto und ohne Upload: E-Rechnungen lesen, KI-Agenten-Dateien prüfen und mehr.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">NevioCore Tools</a>
+    <button id="lang" class="lang" type="button">EN</button>
+  </header>
+  <main>
+    <h1 data-i18n="title">Kostenlose Werkzeuge, die bei dir bleiben</h1>
+    <p class="lead" data-i18n="lead">Kein Konto, keine Werbung, kein Upload. Jedes Werkzeug läuft komplett in deinem Browser. Der Code ist offen auf GitHub.</p>
+    <div class="cards">
+      <a class="card" href="e-rechnung-viewer/">
+        <span class="tag">DE</span><span class="tag">EN</span><span class="tag" data-i18n="tagBiz">Firmen &amp; Selbstständige</span>
+        <h2 data-i18n="erTitle">E-Rechnung lesen</h2>
+        <p data-i18n="erText">XRechnung oder ZUGFeRD reinziehen und als normale Rechnung sehen, mit Rechencheck, IBAN-Prüfung, Druck und CSV.</p>
+      </a>
+      <a class="card" href="skillcheck/">
+        <span class="tag">EN</span><span class="tag" data-i18n="tagDev">Entwickler &amp; KI</span>
+        <h2>SkillCheck</h2>
+        <p data-i18n="scText">Prüft SKILL.md, CLAUDE.md und AGENTS.md für KI-Agenten auf typische Fehler, bevor du sie teilst.</p>
+      </a>
+    </div>
+    <p class="small" style="margin-top:28px" data-i18n="more">Wünsch dir ein Werkzeug: öffne ein Issue auf GitHub.</p>
+  </main>
+  <footer class="foot">
+    <a href="https://github.com/NevioCore" rel="noopener">GitHub</a> ·
+    <a href="https://ko-fi.com/neviocore" rel="noopener" data-i18n="donate">Kaffee spendieren ☕</a>
+  </footer>
+  <script type="module">
+    import { setupLang } from './i18n.js';
+    setupLang({
+      de: {},
+      en: {
+        title: 'Free tools that stay on your device',
+        lead: 'No account, no ads, no upload. Every tool runs entirely in your browser. The code is open on GitHub.',
+        tagBiz: 'Business', erTitle: 'Read an e-invoice',
+        erText: 'Drop an XRechnung or ZUGFeRD file and see a normal invoice, with arithmetic and IBAN checks, print and CSV.',
+        tagDev: 'Developers & AI', scText: 'Lints SKILL.md, CLAUDE.md and AGENTS.md for AI agents before you share them.',
+        more: 'Want a tool? Open an issue on GitHub.', donate: 'Buy me a coffee ☕',
+      },
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+:root{--bg:#0f1117;--fg:#e6e8ee;--mut:#8b91a3;--card:#181b24;--bd:#2a2f3d;--ac:#6ea8fe;--err:#ff6b6b;--warn:#ffc857;--tip:#6ee7b7}
+:root[data-theme=light]{--bg:#f6f7fb;--fg:#1b1e27;--mut:#5d6477;--card:#fff;--bd:#d9dce6;--ac:#1d5fd1;--err:#c62828;--warn:#a86a00;--tip:#0a7a55}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+.top{position:relative;max-width:860px;margin:0 auto;padding:28px 16px 8px}
+.top h1{margin:0;font-size:1.9rem}.top p{color:var(--mut);margin:.3rem 0}
+.top #theme{position:absolute;right:16px;top:28px}
+main{max-width:860px;margin:0 auto;padding:8px 16px}
+.drop{border:2px dashed var(--bd);border-radius:10px;padding:14px;text-align:center;color:var(--mut);margin-bottom:10px}
+.drop.over{border-color:var(--ac);color:var(--ac)}
+textarea{width:100%;height:240px;background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:10px;padding:12px;font:13px/1.45 ui-monospace,Menlo,monospace;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+button,select{background:var(--ac);color:#fff;border:0;border-radius:8px;padding:9px 16px;font:inherit;cursor:pointer}
+select{background:var(--card);color:var(--fg);border:1px solid var(--bd);padding:8px}
+button.ghost{background:transparent;color:var(--ac);border:1px solid var(--bd)}
+.result{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:16px 0}
+.summary{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.score{font-size:2.6rem;font-weight:700;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;border:6px solid var(--tip);color:var(--tip)}
+.score.mid{border-color:var(--warn);color:var(--warn)}.score.bad{border-color:var(--err);color:var(--err)}
+.meta{color:var(--mut);margin-bottom:8px}
+.issues{list-style:none;padding:0;margin:14px 0 0}
+.issues li{display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--bd)}
+.badge{flex:none;font-size:.72rem;font-weight:700;text-transform:uppercase;padding:2px 8px;border-radius:99px;height:fit-content;border:1px solid}
+.error .badge{color:var(--err)}.warning .badge{color:var(--warn)}.tip .badge{color:var(--tip)}
+.ln{color:var(--mut);font-family:ui-monospace,monospace;flex:none;min-width:3.2em}
+footer{text-align:center;color:var(--mut);padding:24px 16px 40px;font-size:.9rem}
+a{color:var(--ac)}
+@media(max-width:520px){.top #theme{position:static;margin-top:8px}.score{width:80px;height:80px;font-size:2rem}}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillCheck – lint SKILL.md, CLAUDE.md and AGENTS.md</title>
+<meta name="description" content="Free offline linter for AI agent instruction files: SKILL.md, CLAUDE.md, AGENTS.md.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>SkillCheck</h1>
+  <p>Lint your <code>SKILL.md</code>, <code>CLAUDE.md</code> and <code>AGENTS.md</code>. Runs 100% in your browser, nothing is uploaded.</p>
+  <button id="theme" class="ghost" type="button" aria-label="Toggle theme">Theme</button>
+</header>
+<main>
+  <section class="input">
+    <div id="drop" class="drop" tabindex="0">Drop a file here, or paste text below</div>
+    <textarea id="text" spellcheck="false" placeholder="Paste SKILL.md / CLAUDE.md / AGENTS.md content..."></textarea>
+    <div class="row">
+      <label>Type
+        <select id="type"><option value="auto">Auto-detect</option><option value="skill">SKILL.md</option><option value="claude">CLAUDE.md</option><option value="agents">AGENTS.md</option></select>
+      </label>
+      <button id="run" type="button">Check</button>
+      <button id="sample" class="ghost" type="button">Load example</button>
+    </div>
+  </section>
+  <section id="result" class="result" hidden aria-live="polite">
+    <div class="summary">
+      <div id="score" class="score">0</div>
+      <div><div id="meta" class="meta"></div><button id="share" type="button">Share (copy badge)</button> <span id="copied" class="meta"></span></div>
+    </div>
+    <ul id="issues" class="issues"></ul>
+  </section>
+</main>
+<footer>
+  Made by NevioCore · <a href="https://ko-fi.com/neviocore">Buy me a coffee</a> · <a href="../">More free tools</a> ·
+  <a href="https://github.com/NevioCore">Need a custom AI agent/automation? Hire me</a>
+</footer>
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-Rechnung lesen – XRechnung & ZUGFeRD Viewer (kostenlos, lokal)</title>
+  <meta name="description" content="XRechnung- oder ZUGFeRD-Datei reinziehen und als lesbare Rechnung sehen. Kostenlos, ohne Konto, ohne Upload: alles läuft in deinem Browser.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="../">NevioCore Tools</a>
+    <button id="lang" class="lang" type="button">EN</button>
+  </header>
+
+  <main>
+    <h1 data-i18n="title">E-Rechnung lesen</h1>
+    <p class="lead" data-i18n="lead">XRechnung (XML) oder ZUGFeRD/Factur-X (PDF) hier reinziehen. Du siehst sofort eine lesbare Rechnung mit Plausibilitätscheck. Nichts wird hochgeladen.</p>
+
+    <label id="drop" class="drop" for="file">
+      <input id="file" type="file" accept=".xml,.pdf,application/xml,text/xml,application/pdf" multiple hidden>
+      <strong data-i18n="drop">Datei hierher ziehen oder klicken</strong>
+      <span data-i18n="dropHint">.xml (XRechnung UBL/CII) oder .pdf (ZUGFeRD/Factur-X)</span>
+    </label>
+    <p class="demo"><button id="demo" type="button" class="link" data-i18n="demo">Beispielrechnung ansehen</button></p>
+
+    <div id="error" class="error" hidden></div>
+    <div id="out"></div>
+
+    <section class="info">
+      <h2 data-i18n="whyTitle">Wozu?</h2>
+      <p data-i18n="why">Seit 2025 müssen Firmen in Deutschland E-Rechnungen empfangen können. Eine XRechnung ist aber nur XML, ohne Programm nicht lesbar. Dieses Werkzeug zeigt sie als normale Rechnung an, mit Druckansicht und CSV-Export der Positionen.</p>
+      <p class="small" data-i18n="disclaimer">Hinweis: Das ist eine Lesehilfe mit einfachen Rechenchecks, keine rechtliche oder steuerliche Prüfung. Für die formale Prüfung gibt es den offiziellen KoSIT-Validator.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>
+      <span data-i18n="free">Kostenlos und Open Source.</span>
+      <a href="https://github.com/NevioCore" rel="noopener">GitHub</a> ·
+      <a class="kofi" href="https://ko-fi.com/neviocore" rel="noopener" data-i18n="donate">Kaffee spendieren ☕</a> ·
+      <a href="https://payhip.com/b/7lPiF" rel="noopener" data-i18n="kit">E-Rechnung Starter-Paket (Leitfaden + Excel-Werkzeug)</a>
+    </p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -3,12 +3,12 @@
 Free little tools that run **entirely in your browser**. No account, no upload, no ads.
 Kostenlose kleine Werkzeuge, die **komplett im Browser** laufen. Kein Konto, kein Upload, keine Werbung.
 
-**Live:** https://neviocore.github.io/tools/
+**Live:** https://nevioniebel.tech/tools/
 
 | Tool | What it does |
 | --- | --- |
-| [E-Rechnung lesen / Read an e-invoice](https://neviocore.github.io/tools/e-rechnung-viewer/) | Shows XRechnung (UBL + CII) and ZUGFeRD/Factur-X PDF invoices as a readable invoice, with arithmetic checks, IBAN checksum, print view and CSV export of line items. DE/EN. |
-| [SkillCheck](https://neviocore.github.io/tools/skillcheck/) | Lints `SKILL.md`, `CLAUDE.md` and `AGENTS.md` files for AI agents. |
+| [E-Rechnung lesen / Read an e-invoice](https://nevioniebel.tech/tools/e-rechnung-viewer/) | Shows XRechnung (UBL + CII) and ZUGFeRD/Factur-X PDF invoices as a readable invoice, with arithmetic checks, IBAN checksum, print view and CSV export of line items. DE/EN. |
+| [SkillCheck](https://nevioniebel.tech/tools/skillcheck/) | Lints `SKILL.md`, `CLAUDE.md` and `AGENTS.md` files for AI agents. |
 
 The e-invoice viewer is a reading aid, not a legal validation. For formal validation use the official KoSIT validator.
 It was tested against the 148 sample invoices of the KoSIT XRechnung test suite and python-drafthorse.
